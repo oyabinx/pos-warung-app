@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung POS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WARUNG POS</h1>
+        </header>
+        
+        <div class="input-section">
+            <label for="barcode-input">SCAN BARCODE / KETIK:</label>
+            <input type="text" id="barcode-input" placeholder="Scan..." autofocus autocomplete="off">
+            <div id="status-message">Siap Scan</div>
+        </div>
+
+        <div class="cart-section">
+            <table id="cart-table">
+                <thead>
+                    <tr>
+                        <th style="width: 50%;">NAMA BARANG</th>
+                        <th style="width: 20%;">HARGA</th>
+                        <th style="width: 10%;">QTY</th>
+                        <th style="width: 20%;">TOTAL</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-body">
+                    <!-- Items go here -->
+                </tbody>
+            </table>
+        </div>
+
+        <div class="footer-section">
+            <div class="total-display">
+                TOTAL: <span id="grand-total">Rp 0</span>
+            </div>
+            <div class="actions">
+                <button id="btn-cancel" class="btn btn-danger">BATAL (F4)</button>
+                <button id="btn-pay" class="btn btn-success">BAYAR (Enter)</button>
+            </div>
+        </div>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+</html>
